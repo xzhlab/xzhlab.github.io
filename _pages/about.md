@@ -414,6 +414,13 @@ ___
     </tr>
 
 <tr>
+  <td style="border: none;"></td>
+  <td style="border: none; text-align: left;">
+    <img src="../images/2d.png" alt="5" style="width: 115px; height: 153px; margin: 7px 8px 4px 0; display: inline-block; vertical-align: top; border-radius: 8px;">
+  </td>
+</tr>
+
+<tr>
       <td style="color: #7a2b2b; width: 20%; border: none; vertical-align: top; text-align: right;"></td>
       <td style="border: none; word-wrap: break-word;"><strong><i>Junwei</i></strong> gets the work <em>Mechanistic insights into the weakly temperature-dependent thermal conductivity of La2Zr2O7 crystals through quartic anharmonic renormalization</em> published on <strong><span style="color: #1488b8;"><em>Phys. Chem. Chem. Phys.</em></span></strong>.</td>
     </tr>
