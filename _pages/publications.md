@@ -8,7 +8,7 @@ author_profile: false
 
 <span style="font-size:16px"> *Junwei Che, Guoliang Ren, Xuezhi Wang, Jiajun Linghu, Shengli Zhang; Mechanistic insights into the weakly temperature-dependent thermal conductivity of La2Zr2O7 crystals through quartic anharmonic renormalization. Phys. Chem. Chem. Phys. 2026; 28 (43): 27173–27187*.<span>
 
-<span style="font-size:16px"> *Z. Chen, J. Che, Y. Xu, J. Linghu, L. Wang, X. Wang. Dynamic capture of cracks propagation behavior and thermal transport within high entropy ceramics under elevated thermal stress field, Ceramics International, Online*.<span>
+<span style="font-size:16px"> *Z. Chen, J. Che, Y. Xu, J. Linghu, L. Wang, X. Wang. Dynamic capture of cracks propagation behavior and thermal transport within high entropy ceramics under elevated thermal stress field, Ceramics International, Volume 52, Issue 24, Part A, 2026, Pages 42620-42627*.<span>
 
 <span style="font-size:16px"> *J. Linghu, J. Wen, Z. Liang, X. Sun, J. Zhang, X. Wang, J. Che, S. Wei. Self-driven near-Infrared photodetector based on WTe2/PdS2 two-dimensional heterostructure with ultra-high polarization sensitivity, Surfaces and Interfaces, Vol 96, 2026, 109881*.<span>
 
